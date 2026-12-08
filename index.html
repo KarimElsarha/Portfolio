@@ -73,7 +73,7 @@
       <button class="navlink" data-target="projects" data-i18n="nav.projects">Projects</button>
       <button class="navlink" data-target="education" data-i18n="nav.education">Education</button>
       <button class="navlink" data-target="contact" data-i18n="nav.contact">Contact</button>
-      <a class="nav-download cv-download" href="cv.pdf" download data-i18n="nav.cvDownload">Download CV</a>
+      <a class="nav-download cv-download" href="Karim%20Elsarha%20CV.pdf" download="Karim Elsarha CV.pdf" data-i18n="nav.cvDownload">Download CV</a>
     </nav>
     <div class="navctas">
       <button class="lang-btn desktop" id="langBtn" lang="ar">العربية</button>
@@ -89,7 +89,7 @@
     <button class="navlink" data-target="projects" data-i18n="nav.projects">Projects</button>
     <button class="navlink" data-target="education" data-i18n="nav.education">Education</button>
     <button class="navlink" data-target="contact" data-i18n="nav.contact">Contact</button>
-    <a class="nav-download cv-download" href="cv.pdf" download data-i18n="nav.cvDownload">Download CV</a>
+    <a class="nav-download cv-download" href="Karim%20Elsarha%20CV.pdf" download="Karim Elsarha CV.pdf" data-i18n="nav.cvDownload">Download CV</a>
     <button class="lang-btn" id="langBtnMobile" lang="ar" style="margin-top:14px; align-self:flex-start;">العربية</button>
   </div>
 </header>
@@ -110,7 +110,7 @@
       <div class="ctas">
         <button class="btn btn-gold navlink" data-target="cases" data-i18n="hero.cta1">View My Work</button>
         <button class="btn btn-ghost navlink" data-target="contact" data-i18n="hero.cta2">Get in Touch</button>
-        <a class="btn btn-download" href="cv.pdf" download data-i18n="hero.cvDownload">Download CV</a>
+        <a class="btn btn-download" href="Karim%20Elsarha%20CV.pdf" download="Karim Elsarha CV.pdf" data-i18n="hero.cvDownload">Download CV</a>
       </div>
     </div>
     <div class="hero-photo">
@@ -605,7 +605,7 @@
     </div>
     <div class="availability" data-i18n="contact.avail">Available to join within one month · Open to relocation (KSA/GCC)</div>
     <div class="contact-downloads">
-      <a class="btn btn-download" href="cv.pdf" download data-i18n="contact.cvDownload">Download CV</a>
+      <a class="btn btn-download" href="Karim%20Elsarha%20CV.pdf" download="Karim Elsarha CV.pdf" data-i18n="contact.cvDownload">Download CV</a>
       <a class="btn btn-outline-navy" href="Karim-Elsarha-Portfolio.pdf" download data-i18n="contact.portfolioDownload">Download Portfolio (PDF)</a>
     </div>
   </div>
@@ -1020,7 +1020,7 @@ try{
 
 document.querySelectorAll('a[download]').forEach(a=>{
   a.addEventListener('click', ()=>{
-    const isCV = a.getAttribute('href') === 'cv.pdf';
+    const isCV = /cv\.pdf$/i.test(decodeURIComponent(a.getAttribute('href')));
     notify(isCV ? 'CV downloaded' : 'Portfolio downloaded', ['inbox_tray'], 'File: ' + a.getAttribute('href'));
   });
 });

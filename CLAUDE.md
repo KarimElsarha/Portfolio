@@ -15,7 +15,7 @@ Owner: Karim Elsarha, Inventory Planning & Control Manager at SCZONE (since Jan 
 ## Hard rules about content
 - Never invent a number, date, name, project detail or claim. If something is missing, leave a
   `TODO(Karim)` comment in the code and list it for me at the end of the stage.
-- Every metric must match the current CV (Nov 2026 rebuild, published as `cv.pdf`). If the site and the
+- Every metric must match the current CV (Nov 2026 rebuild, published as `Karim Elsarha CV.pdf`; `cv.pdf` is kept as a copy for old links). If the site and the
   CV disagree, the CV wins.
 - Nov 2026: the old metrics (35%, 60%, 80%, 65%, 55%, 98%, 90%, 800+ suppliers, 19% disqualified,
   AI-driven/AI-assisted forecasting) were removed on purpose because they had no evidence. Do not
