@@ -613,3 +613,11 @@
     .hero-photo::before{ inset:12px -12px -12px 12px; }
     html[dir="rtl"] .hero-photo::before{ inset:12px 12px -12px -12px; }
   }
+
+  /* Gold frame sits on the portrait itself and moves with it (replaces the offset frame) */
+  .hero-photo::before{ display:none !important; }
+  .hero-photo .frame::after{
+    content:""; position:absolute; inset:0; z-index:2; pointer-events:none;
+    border:2px solid rgba(212,175,55,.85); border-radius:inherit;
+    box-shadow:inset 0 0 0 6px rgba(212,175,55,.10);
+  }
